@@ -1,0 +1,4 @@
+campus-hud/card-empty 0 0 18 34 0 0
+campus-hud/card-full 18 0 18 34 0 0
+campus-hud/notice 36 0 33 42 0 0
+campus-hud/charge 69 0 56 18 0 0

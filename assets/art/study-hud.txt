@@ -1,0 +1,9 @@
+study-hud/plate 0 0 21 44 0 0
+study-hud/heart 21 0 22 20 0 0
+study-hud/heart-empty 43 0 22 20 0 0
+study-hud/card-empty 65 0 16 28 0 0
+study-hud/card-full 81 0 16 28 0 0
+study-hud/weapon-slot 97 0 38 30 0 0
+study-hud/tag 135 0 13 26 0 0
+study-hud/track 148 0 17 30 0 0
+study-hud/charge 165 0 56 18 0 0

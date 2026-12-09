@@ -1,0 +1,7 @@
+level-ui/menu-highlight 0 0 1 36 0 0
+level-ui/parry-white 1 0 5 30 0 0
+level-ui/parry-pink 6 0 5 30 0 0
+level-ui/death-tick 11 0 4 26 0 0
+level-ui/keycap 15 0 7 26 0 0
+level-ui/aim-marker 22 0 6 6 0 0
+level-ui/scrim 28 0 1 1 0 0

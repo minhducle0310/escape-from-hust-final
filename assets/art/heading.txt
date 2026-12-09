@@ -1,0 +1,7 @@
+heading/escape 0 0 346 87 177 45
+heading/from-hust 346 0 439 73 222 38
+heading/chon-trang-bi 0 87 373 53 189 23
+heading/cai-dat 373 87 207 67 105 37
+heading/qua-mon 580 87 299 77 155 48
+heading/doi-phim 0 164 207 65 104 44
+heading/escape-from-hust 207 164 526 50 265 26

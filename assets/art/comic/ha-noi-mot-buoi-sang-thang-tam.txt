@@ -1,0 +1,7 @@
+comic/ha-noi-mot-buoi-sang-thang-tam/page1-panel1-caption 0 250 560 28 2 2
+comic/ha-noi-mot-buoi-sang-thang-tam/page1-panel2-bubble1 358 0 338 136 -1 -30
+comic/ha-noi-mot-buoi-sang-thang-tam/page2-panel1-caption 249 142 560 28 2 2
+comic/ha-noi-mot-buoi-sang-thang-tam/page2-panel2-bubble1 0 0 358 142 9 -34
+comic/ha-noi-mot-buoi-sang-thang-tam/page3-panel1-caption 0 222 920 28 2 2
+comic/ha-noi-mot-buoi-sang-thang-tam/page3-panel2-bubble1 0 142 249 80 -194 -30
+comic/ha-noi-mot-buoi-sang-thang-tam/page3-panel3-bubble1 696 0 297 80 1 -40
