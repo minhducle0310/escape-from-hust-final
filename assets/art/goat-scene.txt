@@ -1,0 +1,4 @@
+goat-scene/arrival 0 0 72 132 36 132
+goat-scene/threat 72 0 480 83 235 83
+goat-scene/boss-reply 552 0 334 66 167 28
+goat-scene/decree 0 132 448 368 224 194

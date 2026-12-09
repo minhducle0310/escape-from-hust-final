@@ -1,0 +1,12 @@
+comic/layer/bedroom 0 0 280 240 0 0
+comic/layer/walk-sky 280 0 280 240 0 0
+comic/layer/walk-kerb 560 0 280 240 0 0
+comic/layer/coach 0 240 225 240 0 0
+comic/layer/coach-window 225 240 225 240 0 0
+comic/layer/farm-land 450 240 225 240 0 0
+comic/layer/pond 675 240 280 240 0 0
+comic/layer/pond-hat 0 480 280 240 0 0
+comic/layer/the-end 280 480 168 240 0 0
+comic/layer/monster-hill 448 480 460 150 0 0
+comic/layer/monster-gate 0 720 460 150 0 0
+comic/layer/intro-shock-wall 460 720 225 84 0 0

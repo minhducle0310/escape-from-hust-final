@@ -1,0 +1,5 @@
+comic/chuyen-xe-cuoi-ngay-ve-que/page1-panel1-caption 0 129 450 28 2 2
+comic/chuyen-xe-cuoi-ngay-ve-que/page1-panel1-bubble1 350 0 278 96 -86 -200
+comic/chuyen-xe-cuoi-ngay-ve-que/page1-panel2-caption 0 157 450 28 2 2
+comic/chuyen-xe-cuoi-ngay-ve-que/page2-panel1-bubble1 0 0 350 129 -105 -7
+comic/chuyen-xe-cuoi-ngay-ve-que/page2-panel2-caption 450 129 336 28 2 2

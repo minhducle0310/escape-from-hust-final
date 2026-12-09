@@ -1,0 +1,9 @@
+hud/heart-cd1628 0 0 27 24 0 0
+hud/coin 27 0 18 18 0 0
+hud/warning-empty 45 0 22 26 2 2
+hud/warning-given 67 0 22 26 2 2
+hud/progress-boss 89 0 30 24 0 0
+hud/progress-marker 119 0 16 22 0 0
+hud/warning-credits-empty 135 0 22 26 2 2
+hud/warning-credits-given 157 0 22 26 2 2
+hud/heart-ff7a86 179 0 27 24 0 0

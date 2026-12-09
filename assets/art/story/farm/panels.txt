@@ -1,0 +1,4 @@
+1 20 24 450 480 page1-panel1 comic/chuyen-xe-cuoi-ngay-ve-que/page1-panel1 1 1
+1 490 24 450 480 page1-panel2 comic/chuyen-xe-cuoi-ngay-ve-que/page1-panel2 1 0
+2 20 24 560 480 page2-panel1 comic/chuyen-xe-cuoi-ngay-ve-que/page2-panel1 0 1
+2 604 24 336 480 page2-panel2 comic/chuyen-xe-cuoi-ngay-ve-que/page2-panel2 1 0

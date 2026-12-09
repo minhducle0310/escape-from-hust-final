@@ -1,0 +1,9 @@
+level-pause/keys 0 0 520 400 0 0
+level-pause/menu-0 520 0 384 280 192 0
+level-pause/menu-0-on 904 0 384 280 192 0
+level-pause/menu-1 1288 0 384 280 192 0
+level-pause/menu-1-on 0 400 384 280 192 0
+level-pause/menu-2 384 400 384 280 192 0
+level-pause/menu-2-on 768 400 384 280 192 0
+level-pause/menu-3 1152 400 384 280 192 0
+level-pause/menu-3-on 1536 400 384 280 192 0
