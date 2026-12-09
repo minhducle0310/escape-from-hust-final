@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src/core" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/gameplay" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/screens" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/story" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/art" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/levels/tutorial" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/levels/man1" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/levels/man2" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/levels/man3" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/levels/goat" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/tools" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/build" />
+      <excludeFolder url="file://$MODULE_DIR$/dist" />
+      <excludeFolder url="file://$MODULE_DIR$/out" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>

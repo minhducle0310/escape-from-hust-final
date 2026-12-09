@@ -1,0 +1,7 @@
+icon/icon-16 552 0 16 16 0 0
+icon/icon-24 528 0 24 24 0 0
+icon/icon-32 496 0 32 32 0 0
+icon/icon-48 448 0 48 48 0 0
+icon/icon-64 384 0 64 64 0 0
+icon/icon-128 256 0 128 128 0 0
+icon/icon-256 0 0 256 256 0 0

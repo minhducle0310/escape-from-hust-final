@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Escape from HUST",
+            "request": "launch",
+            "mainClass": "Main",
+            "args": "--windowed",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

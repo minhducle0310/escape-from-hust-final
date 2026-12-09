@@ -1,0 +1,21 @@
+# Compiled classes and build output
+*.class
+out/
+build/
+dist/
+
+# Personal IDE files
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+*.iws
+.classpath
+.project
+.settings/
+bin/
+
+# Local save and crash logs
+save.json
+*.log
+hs_err_pid*
+replay_pid*

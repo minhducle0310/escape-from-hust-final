@@ -1,0 +1,24 @@
+{
+    "java.project.sourcePaths": [
+        "src/core",
+        "src/gameplay",
+        "src/screens",
+        "src/story",
+        "src/art",
+        "src/levels/tutorial",
+        "src/levels/man1",
+        "src/levels/man2",
+        "src/levels/man3",
+        "src/levels/goat",
+        "tests",
+        "tools"
+    ],
+    "java.project.outputPath": "out",
+    "java.project.referencedLibraries": [],
+    "files.encoding": "utf8",
+    "java.import.exclusions": [
+        "**/build/**",
+        "**/dist/**",
+        "**/out/**"
+    ]
+}
