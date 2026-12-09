@@ -1,0 +1,12 @@
+boss/tv-blackout/wave-0 0 0 64 56 32 56
+boss/tv-blackout/wave-1 64 0 64 56 32 56
+boss/tv-blackout/wave-2 128 0 64 56 32 56
+boss/tv-blackout/wave-3 192 0 64 56 32 56
+boss/tv-blackout/wave-4 256 0 64 56 32 56
+boss/tv-blackout/wave-5 320 0 64 56 32 56
+boss/tv-blackout/wave-6 384 0 64 56 32 56
+boss/tv-blackout/wave-7 448 0 64 56 32 56
+boss/tv-blackout/wave-8 512 0 64 56 32 56
+boss/tv-blackout/wave-9 576 0 64 56 32 56
+boss/tv-blackout/wave-10 640 0 64 56 32 56
+boss/tv-blackout/wave-11 704 0 64 56 32 56

@@ -1,0 +1,5 @@
+bg/phong-thay-goat/sky 488 0 480 270 0 0
+bg/phong-thay-goat/far 0 270 488 270 0 0
+bg/phong-thay-goat/mid 0 270 488 270 0 0
+bg/phong-thay-goat/foreground 0 270 488 270 0 0
+bg/phong-thay-goat/near 0 0 488 270 0 0

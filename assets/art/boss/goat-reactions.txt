@@ -1,0 +1,7 @@
+boss/goat-reactions/lane 0 0 80 470 0 0
+boss/goat-reactions/wall-left 80 0 240 470 0 0
+boss/goat-reactions/wall-right 320 0 240 470 0 0
+boss/goat-reactions/like-head 560 0 66 44 0 0
+boss/goat-reactions/love-head 626 0 66 44 0 0
+boss/goat-reactions/like-tail 560 44 66 126 0 0
+boss/goat-reactions/love-tail 626 44 66 126 0 0

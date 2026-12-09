@@ -1,0 +1,16 @@
+paper/expulsion-sinh-vien-da-nhan-du-3-lan-canh-cao 0 0 448 368 224 194
+paper/stamp 448 0 200 68 100 34
+paper/expulsion-sinh-vien-da-nhan-du-4-lan-canh-cao 0 368 448 368 224 194
+paper/withdrawal 448 368 448 368 224 194
+paper/signature-0 896 368 112 12 0 1
+paper/signature-1 0 736 112 12 0 1
+paper/signature-2 112 736 112 12 0 1
+paper/signature-3 224 736 112 12 0 1
+paper/signature-4 336 736 112 12 0 1
+paper/signature-5 448 736 112 12 0 1
+paper/signature-6 560 736 112 12 0 1
+paper/signature-7 672 736 112 12 0 1
+paper/signature-9 784 736 112 12 0 1
+paper/signature-10 896 736 112 12 0 1
+paper/signature-11 0 748 112 12 0 1
+paper/signature-12 112 748 112 12 0 1
