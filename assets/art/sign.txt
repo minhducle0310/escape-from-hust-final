@@ -1,0 +1,8 @@
+sign/checkpoint-1 100 0 72 104 36 8
+sign/checkpoint-1-on 316 0 72 104 36 8
+sign/checkpoint-2 388 0 72 104 36 8
+sign/checkpoint-2-on 172 0 72 104 36 8
+sign/checkpoint-3 460 0 72 104 36 8
+sign/checkpoint-3-on 244 0 72 104 36 8
+sign/positive-point 0 0 100 104 50 0
+sign/positive-point-star 532 0 12 12 6 6

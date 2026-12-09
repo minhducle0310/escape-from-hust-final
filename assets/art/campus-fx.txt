@@ -1,0 +1,13 @@
+campus-fx/hit 0 0 32 32 16 16
+campus-fx/smoke 32 0 24 21 12 10
+campus-fx/parry 56 0 64 64 32 32
+campus-fx/scrap 120 0 8 8 4 4
+campus-fx/warning 128 0 48 12 0 0
+campus-fx/beam 176 0 48 16 0 0
+campus-fx/piston 224 0 64 12 0 0
+campus-fx/platform 288 0 57 12 0 0
+campus-fx/door-left 345 0 54 134 0 0
+campus-fx/door-right 399 0 54 134 0 0
+campus-fx/field 453 0 54 70 0 0
+campus-fx/spark 507 0 12 8 6 4
+campus-fx/danger 519 0 12 12 6 6

@@ -1,0 +1,11 @@
+tutorial/plane-launcher 266 0 72 80 6 0
+tutorial/paper-plane 466 0 44 20 22 10
+tutorial/target 206 0 60 94 30 30
+tutorial/barrier-post 188 0 12 126 6 126
+tutorial/barrier-rope 200 0 6 118 3 -10
+tutorial/hard-exam 96 0 92 140 0 0
+tutorial/clock 338 0 64 64 32 32
+tutorial/exit-door 0 0 96 180 8 40
+tutorial/clock-flash 402 0 64 64 32 32
+tutorial/target-flash 92 180 60 94 30 30
+tutorial/hard-exam-flash 0 180 92 140 0 0
