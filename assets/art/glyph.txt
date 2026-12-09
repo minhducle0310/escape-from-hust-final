@@ -1,0 +1,17 @@
+glyph/plus-4-fff4c8-e8a21c 807 0 36 36 8 8
+glyph/equals-3-ffffff-none 870 0 27 21 6 6
+glyph/plus-3-fff4c8-e8a21c 843 0 27 27 6 6
+glyph/plus-5-fff4c8-e8a21c 613 0 45 45 10 10
+glyph/times-5-ffd6a8-e0532a 658 0 45 45 10 10
+glyph/pi-5-f1d6ff-8e4fc8 558 0 55 45 10 10
+glyph/integral-5-c9f4ff-2c9ac4 486 0 40 60 10 10
+glyph/pi-4-f1d6ff-8e4fc8 763 0 44 36 8 8
+glyph/plus-11.818181818181817-fff4c8-e8a21c 322 0 108 108 24 24
+glyph/plus-26.36363636363636-fff4c8-e8a21c 0 0 238 238 53 53
+glyph/times-4-ffd6a8-e0532a 727 0 36 36 8 8
+glyph/times-2-ffd6a8-e0532a 915 0 18 18 4 4
+glyph/times-2-ffd6a8-none 897 0 18 18 4 4
+glyph/integral-4-c9f4ff-2c9ac4 526 0 32 48 8 8
+glyph/integral-3-c9f4ff-2c9ac4 703 0 24 36 6 6
+glyph/integral-7-c9f4ff-2c9ac4 430 0 56 84 14 14
+glyph/integral-10.333333333333334-c9f4ff-2c9ac4 238 0 84 125 21 21
